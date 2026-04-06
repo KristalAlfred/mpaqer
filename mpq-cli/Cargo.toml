@@ -1,0 +1,25 @@
+[package]
+name = "mpq-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI for reading and creating MPQ archives"
+license = "MIT"
+repository = "https://github.com/kristalalfred/mpaqer"
+rust-version = "1.80"
+categories = ["command-line-utilities", "compression", "game-development"]
+keywords = ["mpq", "warcraft", "archive", "wow", "cli"]
+
+[[bin]]
+name = "mpq"
+path = "src/main.rs"
+
+[dependencies]
+mpq = { path = "../mpq" }
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+flate2 = "1"
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"

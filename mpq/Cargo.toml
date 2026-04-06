@@ -1,0 +1,22 @@
+[package]
+name = "mpq"
+version = "0.1.0"
+edition = "2021"
+description = "MPQ archive library and CLI for WoW 3.3.5 (WOTLK)"
+license = "MIT"
+repository = "https://github.com/kristalalfred/mpaqer"
+rust-version = "1.80"
+categories = ["compression", "game-development", "parser-implementations"]
+keywords = ["mpq", "warcraft", "archive", "wow", "stormlib"]
+
+[dependencies]
+thiserror = "2"
+bitflags = "2"
+flate2 = "1"
+bzip2 = "0.5"
+crc32fast = "1"
+md-5 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"
+hex-literal = "0.4"
